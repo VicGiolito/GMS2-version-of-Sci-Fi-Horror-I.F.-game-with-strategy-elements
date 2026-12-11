@@ -2,7 +2,7 @@
   "resourceType": "GMSprite",
   "resourceVersion": "1.0",
   "name": "spr_tiles_research_vessel_132",
-  "bbox_bottom": 527,
+  "bbox_bottom": 677,
   "bbox_left": 0,
   "bbox_right": 1979,
   "bbox_top": 0,

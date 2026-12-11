@@ -91,6 +91,7 @@
     {"name":"scr_return_mob_with_enemy_id","order":1,"path":"scripts/scr_return_mob_with_enemy_id/scr_return_mob_with_enemy_id.yy",},
     {"name":"scr_return_multi_word_ar","order":6,"path":"scripts/scr_return_multi_word_ar/scr_return_multi_word_ar.yy",},
     {"name":"scr_print_room_scavenge_ar","order":5,"path":"scripts/scr_print_room_scavenge_ar/scr_print_room_scavenge_ar.yy",},
+    {"name":"spr_ascii_tiles_96","order":7,"path":"sprites/spr_ascii_tiles_96/spr_ascii_tiles_96.yy",},
     {"name":"scr_print_char_new_room_text","order":4,"path":"scripts/scr_print_char_new_room_text/scr_print_char_new_room_text.yy",},
     {"name":"scr_center_map_window","order":6,"path":"scripts/scr_center_map_window/scr_center_map_window.yy",},
     {"name":"scr_print_weapon_or_abil_list","order":9,"path":"scripts/scr_print_weapon_or_abil_list/scr_print_weapon_or_abil_list.yy",},

@@ -119,6 +119,7 @@
     {"id":{"name":"scr_return_multi_word_ar","path":"scripts/scr_return_multi_word_ar/scr_return_multi_word_ar.yy",},},
     {"id":{"name":"scr_print_room_scavenge_ar","path":"scripts/scr_print_room_scavenge_ar/scr_print_room_scavenge_ar.yy",},},
     {"id":{"name":"scr_return_location_enum_from_grid_id","path":"scripts/scr_return_location_enum_from_grid_id/scr_return_location_enum_from_grid_id.yy",},},
+    {"id":{"name":"spr_ascii_tiles_96","path":"sprites/spr_ascii_tiles_96/spr_ascii_tiles_96.yy",},},
     {"id":{"name":"scr_print_char_new_room_text","path":"scripts/scr_print_char_new_room_text/scr_print_char_new_room_text.yy",},},
     {"id":{"name":"scr_center_map_window","path":"scripts/scr_center_map_window/scr_center_map_window.yy",},},
     {"id":{"name":"scr_print_weapon_or_abil_list","path":"scripts/scr_print_weapon_or_abil_list/scr_print_weapon_or_abil_list.yy",},},

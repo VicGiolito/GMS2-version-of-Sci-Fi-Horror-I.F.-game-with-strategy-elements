@@ -19,16 +19,16 @@ function scr_print_passive_abils_list(cur_char_id, update_scroll_pos = true){
 				abil_str += $"Hardened Frame: +{PASSIVE_HARDENED_FRAME_ARMOR_BUFF} armor.";
 			}
 			else if abil_enum == passive_abil_type.giant {
-				abil_str += $"Giant Mutant: -{CRAGOS_ACC_DEBUFF} accuracy with ranged weapons, -{CRAGOS_EVASION_DEBUFF} evasion, +{GIANT_MELEE_DMG_BUFF} damage in melee. Increased resistence to most status effects. Can't hide from enemies.";
+				abil_str += $"Giant Mutant: -{CRAGOS_ACC_DEBUFF} accuracy with ranged weapons, -{CRAGOS_EVASION_DEBUFF} evasion, +{GIANT_MELEE_DMG_BUFF} damage in melee. 25% resistence to bleed, stun, poison, infection, and suppression. Can't hide from enemies.";
 			}
 			else if abil_enum == passive_abil_type.healing_factor {
-				abil_str += $"Healing Factor: Automatically heals {HEALING_FACTOR_HEAL_VAL} hit points or {HEALING_FACTOR_HEAL_VAL} infection points each turn, both in combat and outside of it. Does not heal infection during combat. Also has a 20% chance of removing permanent injuries at the start of every turn.";
+				abil_str += $"Healing Factor: Automatically heals {HEALING_FACTOR_HEAL_VAL} hit point{scr_return_plural_s(HEALING_FACTOR_HEAL_VAL)} or {HEALING_FACTOR_HEAL_VAL} infection point{scr_return_plural_s(HEALING_FACTOR_HEAL_VAL)} each turn, both in combat and outside of it. Does not heal infection during combat. Also has a 20% chance of removing permanent injuries at the start of every turn.";
 			}
 			else if abil_enum == passive_abil_type.cybernetic {
-				abil_str += $"Cybernetic: Increased resistence to most status effects and hazards. Susceptible to electrical damage: all electrical damage sustained is doubled.";
+				abil_str += $"Cybernetic: 50% resistence to fire, vacuum, gas, infection, and poison. Susceptible to electrical damage: all electrical damage sustained is doubled.";
 			}
 			else if abil_enum == passive_abil_type.synthetic {
-				abil_str += $"Synthetic: Immune to most status effects and hazards. Immune to morale damage. +1 armor. Does not consume food. Must be 'r'epaired in order to regain hit points. Susceptible to electrical damage: all electrical damage sustained is tripled.";
+				abil_str += $"Synthetic: Immune to most status effects and hazards: fire, vacuum, gas, infection, and poison. 50% resistence to stun. Immune to morale damage. +1 armor. Does not consume food. Must be 'r'epaired with scrap in order to regain hit points. Susceptible to electrical damage: all electrical damage sustained is tripled.";
 			}
 			else if abil_enum == passive_abil_type.child {
 				abil_str += $"Child: Due to their small size, this character can't wield weapons and can't wear marine armor. This character does not automatically trigger combat with enemies while moving between rooms, but will still trigger combat with enemies at the start of each turn, if they are not hidden. Also is the only character small enough to traverse through ventillation shafts.";

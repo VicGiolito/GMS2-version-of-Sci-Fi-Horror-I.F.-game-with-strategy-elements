@@ -39,7 +39,7 @@ function scr_define_global_and_con_data(){
 		"\n",
 		"Here the deafening silence of the void is replaced by the hue and cry of wailing klaxons. Red emergency lighting pulses from the floor like the frenzied heart beat of some wounded beast. The room is in ruins, the guts and bones of the ship's infrastructure on full display. Frayed wiring hangs in sheets from the ceiling, while toppled steel girders splay upon the floor. An exposed pipe in one of the walls has been severed and is rapidly leaking a white gas that settles like fog across the room.\n",
 		"\n",
-		"Row upon row of stasis pods barely breach above the layer of the mist, looming like so many metal coffins in the gloom. They wait like white pearls with throbbing red bellies, beckoning us closer. Their glass lids are fogged with frost.\n",
+		"Row upon row of stasis pods barely breach above the layer of mist, looming like so many metal coffins in the gloom. They wait like white pearls with throbbing red bellies, beckoning us closer. Their glass lids are fogged with frost.\n",
 		"\n",
 		"From here, one can see that most of the sleepers within the stasis pods appear perfectly content within their pale cribs, indifferent to the apparent chaos that is raging all around them.\n",
 		"\n",
@@ -173,14 +173,14 @@ function scr_define_global_and_con_data(){
 		
 		else if i == character.playboy {
 			primary_role_str = "CIVILIAN";
-            char_class_snippet = "Immediately identifiable as the handsome scion of the rival conglomerate Boros Incorporated, better known for his sexual conquests than his contributions to his family's sterling legacy. What is he doing here?"
+            char_class_snippet = "Immediately identifiable as Oberon Agate, the handsome scion of the rival conglomerate Boros Incorporated, better known for his sexual conquests than his contributions to his family's sterling legacy. He's strayed far from the gilded halls of his sprawling estate in the Core; did he get lost during a bender?"
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}
 		
 		else if i == character.criminal {
 			primary_role_str = "CIVILIAN";
-            char_class_snippet = "The barcode branded across this man's forehead displays his status as nothing more than chattle. It's not difficult to end up on the wrong side of the law as a citizen of any one of the thousands of worlds owned by Keth Corp. What is this man's crime?"
+            char_class_snippet = "Emaciated, shorn, haggard, yellowed teeth and blackened finger nails--this man has seen better days. The barcode branded across his forehead displays his status as nothing more than chattle, property of the Core. It's not difficult to end up on the wrong side of the law as a citizen of any one of the thousands of worlds owned by Keth Corp, so what was this man's crime?"
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}
@@ -194,7 +194,7 @@ function scr_define_global_and_con_data(){
 		
 		else if i == character.engineer {
 			primary_role_str = "ENGINEER";
-            char_class_snippet = "His blue overcoat is emblazoned with the Keth Corporation's sigil of a star cresting the shoulder of a shadowed planet. The patch suggests that this is a company man, while the tool belt around his waist indicates that he works for the engineering department, most likely."
+            char_class_snippet = "His blue overcoat is emblazoned with the Keth Corporation's sigil of a star cresting the shoulder of a shadowed planet. The patch suggests that he is a company man, while his grubby fingers and the tool belt around his waist indicate that he works for the engineering department, most likely."
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}
@@ -208,7 +208,7 @@ function scr_define_global_and_con_data(){
 		
 		else if i == character.service_droid {
 			primary_role_str = "ENGINEER";
-            char_class_snippet = "This standard service droid has been deactivated for reasons unknown. Though rather small, it is roughly the same size and shape as a man, with a burnished steel frame, articulated joints, and an expressionless face that sports two large mustaches engraved over a mouth slit. It sleeps in the corner of the stasis chamber with the camera lenses of its eyes wide open, seeing nothing. There is some blackened scoring around the junction box on its metal chest; the old scars of laser blasts, no doubt. Is it still operational?"
+            char_class_snippet = "This standard service droid has been deactivated for reasons unknown. Though rather small, it is roughly the same size and shape as a man, with a burnished steel frame, articulated joints, and an expressionless face that sports a large mustache engraved over a mouth slit. It sleeps in the corner of the stasis chamber with the camera lenses of its eyes wide open, seeing nothing. There is some blackened scoring around the junction box on its metal chest; the old scars of laser blasts, no doubt. Is this droid even still operational?"
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}
@@ -236,14 +236,14 @@ function scr_define_global_and_con_data(){
 		
 		else if i == character.janitor {
 			primary_role_str = "CIVILIAN";
-            char_class_snippet = "An older man in the gray overalls of a technician. A company man, by his sigil. He has a nasty looking head wound. Perhaps he saw something before his sense of self-preservation brought him here?"
+            char_class_snippet = "An middle-aged man in the gray overalls of a technician. A company man, by his sigil. His dark close cropped hair is turning iron. He has a nasty looking head wound; perhaps he saw something before his sense of self-preservation brought him here?"
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}
 		
 		else if i == character.biologist {
 			primary_role_str = "SCIENTIST";
-            char_class_snippet = "Another bespeckled gray beard in a white lab coat, they seem to populate most star ships--especially those that operate well outside of the known regions of space. This one has an imperious look and a slight sneer, even in stasis."
+            char_class_snippet = "Another bespeckled gray beard in a white lab coat, they seem to populate most star ships--especially those that operate well outside of sanctioned space. This one has an imperious look and a slight sneer, even in stasis."
 		
 			array_push(char_bio_ar,"This character's bio hasn't been written yet.");
 		}

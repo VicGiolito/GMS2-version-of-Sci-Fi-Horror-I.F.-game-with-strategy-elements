@@ -485,14 +485,14 @@ function scr_define_structs(){
 
         else if char_type_enum == character.mercenary_cyborg {
             
-			name = "Torvald, 'The Cyborg'";
+			name = "Torvald, 'The Reaver'";
             hp_max = 12;
             hp_cur = 12;
             ability_points_cur = 8;
             ability_points_max = 8;
             sanity_max = 10;
 			
-			nick_name = "Cyborg";
+			nick_name = "Reaver";
 			
 			courage = AVG_COURAGE_VAL+1;
 			
@@ -698,7 +698,7 @@ function scr_define_structs(){
 		}
 
         else if char_type_enum == character.child {
-            name = "Kira, 'The Gamer'";
+            name = "Kira, 'The Child'";
             hp_max = 5;
             hp_cur = hp_max;
             ability_points_cur = 6;
@@ -2456,7 +2456,7 @@ function scr_define_structs(){
                 room_name_str = "STASIS ROOM";
 				
 				pre_event_unpowered_room_desc = [
-					"Klaxons blare, and an eerie red illumination seeps from the emergency lights in the floor. Rows of stasis pods have been arranged in this room, most of them damaged or inoperable. Those corpses who had sought refuge within them have met a truly ignoble end, asphyxiated in their sleep. You were one of the lucky few who managed to fight off hibernation and awaken--though only time will tell if your ultimate fate will be any different from their own. There's only one empty STASIS POD that still looks operational and inviting, gleaming pearl-white in the blood-hued gloom.\n",
+					"Klaxons blare, and an eerie red illumination seeps from the emergency lighting set within the floor. Rows of stasis pods have been arranged in this room, most of them damaged or inoperable. Those corpses who had sought refuge within them have met a truly ignoble end, asphyxiated in their sleep. You were one of the lucky few who managed to fight off hibernation and awaken--though only time will tell if your ultimate fate will be much better than their own. There's only one empty STASIS POD that still looks operational and inviting, gleaming pristine, pearl-white in the blood-hued gloom.\n",
                     "\nThe room itself has been badly damaged. Refuse and debris lay scattered about, along with piles of personal effects: whatever non-essential items the sleepers had hastily stripped from their bodies before clamboring inside the statis pods to seal their doom.\n",
                     "\nHull stresses and fractures have fissured the walls and ceiling, exposing pipes and electrical wires. One particularly damaged PIPE is rapidly venting a noxious white gas, caustic enough to make you sputter and gag. A nearby exposed service panel reveals two huge circular valves: a BRONZE VALVE and a STEEL VALVE.\n"
 				];
